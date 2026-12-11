@@ -5,12 +5,12 @@
 <title>株式会社Eden 会社案内</title>
 <meta name="description" content="教育・AI・デジタルマーケティングを組み合わせたオンライン事業を中心に展開している会社です。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Jost:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Jost:wght@500&family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#2b4562;--blue:#466a91;--aqua:#6bb6cb;--sky:#90c5d5;--red:#dc4946;--ink:#1d2b3d;--ink2:#56657a;--line:#dfe6ee;--paper:#ffffff;--tint:#f2f6fa}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic UI",sans-serif;line-height:1.8;font-size:16px}
+body{overflow-x:clip;background:var(--paper);color:var(--ink);font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic UI",sans-serif;line-height:1.8;font-size:16px}
 a{color:var(--blue)}
 a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px}
@@ -85,14 +85,30 @@ figure.shot figcaption{margin-top:6px;font-size:13px;line-height:1.6;color:var(-
 .stats div{padding:12px 6px;border-radius:10px;background:var(--tint);text-align:center}
 .stats b{display:block;font-size:20px;line-height:1.3;color:var(--navy)}
 .stats span{display:block;margin-top:2px;font-size:12.5px;line-height:1.4;color:var(--ink2)}
-.award h3{font-size:19px;line-height:1.5;color:var(--navy)}
-.award h3 span{display:inline-block}
-.award .pub{margin:2px 0 8px;font-size:13.5px;color:var(--ink2)}
-.award p{font-size:15.5px}
-.award .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-.award figure.lead{margin-top:16px}
-.award figure.lead img{display:block;width:100%;height:auto;border-radius:12px;background:var(--tint)}
-.award figcaption{margin-top:6px;font-size:13px;color:var(--ink2)}
+.award{--gold:#d2ae62;--gold2:#a8894a;--night:#0e1a2c;--night2:#16253b;margin:40px calc(50% - 50vw) 0;padding:56px calc(50vw - 50% + 20px) 52px;background:var(--night);color:#e9edf3}
+.award-in{max-width:680px;margin:0 auto;position:relative;padding:34px 26px 30px;border:1px solid var(--gold2)}
+.award-in::before{content:"";position:absolute;inset:5px;border:1px solid rgba(210,174,98,.35);pointer-events:none}
+.award h2{color:var(--gold);text-align:center;margin-bottom:14px}
+.award h3{font-family:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:700;text-align:center;line-height:1.35;color:#fff}
+.award h3 .en{display:block;font-size:clamp(22px,6.2vw,38px);letter-spacing:.04em}
+.award h3 .ja{display:block;margin-top:8px;font-size:clamp(19px,5vw,24px);color:var(--gold);letter-spacing:.08em}
+.award h3 .ja span{display:inline-block}
+.award .rule{display:block;width:56px;height:1px;margin:18px auto 14px;background:var(--gold)}
+.award .pub{text-align:center;font-size:13.5px;color:#aab6c6;letter-spacing:.08em}
+.award .txt{margin-top:14px;text-align:center;font-size:15.5px;color:#e9edf3}
+.award .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px;border-top:1px solid rgba(210,174,98,.45);border-bottom:1px solid rgba(210,174,98,.45)}
+.award .nums div{padding:16px 8px 14px;text-align:center}
+.award .nums div+div{border-left:1px solid rgba(210,174,98,.45)}
+.award .nums b{display:block;font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:700;font-size:clamp(24px,6.6vw,40px);line-height:1.2;color:var(--gold);white-space:nowrap}
+.award .nums span{display:block;margin-top:4px;font-size:12.5px;line-height:1.5;color:#aab6c6}
+.award figure{margin-top:26px}
+.award figure img,.award figure video{display:block;width:100%;height:auto;background:var(--night2);border:1px solid rgba(210,174,98,.5)}
+.award figcaption{margin-top:8px;font-size:13px;line-height:1.6;color:#aab6c6}
+.award figure.sub{margin-top:10px}
+.award .vid h4{margin-top:30px;font-size:16px;color:#fff;text-align:center}
+.award .vid p{margin-top:6px;font-size:14px;color:#aab6c6;text-align:center}
+.award .vid figure{margin-top:14px}
+@media (max-width:560px){.award-in{padding:28px 16px 24px}}
 figure.event img{display:block;width:100%;height:auto;border-radius:12px;background:var(--tint)}
 figure.event figcaption{margin-top:8px;font-size:13.5px;color:var(--ink2)}
 footer{margin-top:44px;padding:22px 0 34px;border-top:1px solid var(--line);color:var(--ink2);font-size:13px}
@@ -109,7 +125,7 @@ footer{margin-top:44px;padding:22px 0 34px;border-top:1px solid var(--line);colo
 </div></div>
 <main class="wrap">
   <section aria-labelledby="h-pillars"><h2 id="h-pillars">主な事業</h2><div class="pillar"><div class="ic" aria-hidden="true"><i style="height:14px;background:var(--navy)"></i></div><div><h3>中学受験専門のオンライン教育事業</h3><p>全国の小学生を対象に、オンライン個別指導、ライブ授業、受験戦略・志望校選定・併願設計、過去問分析、学習管理、保護者向けコンサルティングなどを提供しています。</p></div></div><div class="pillar"><div class="ic" aria-hidden="true"><i style="height:21px;background:var(--blue)"></i></div><div><h3>AI教育システム・EdTech事業</h3><p>自社の学習アプリ「EdenQuest」と、授業管理・保護者ポータル「EdenTeacher」の企画・開発・運営を行い、AIによる学習分析、個別最適化、講師の指導支援、教育コンテンツのデジタル化などに取り組んでいます。</p></div></div><div class="pillar"><div class="ic" aria-hidden="true"><i style="height:30px;background:var(--aqua)"></i></div><div><h3>オンラインスクール経営・Webマーケティング事業</h3><p>オンライン教育事業の運営で培ったノウハウを活用し、スクールの商品設計、SNS・YouTube・LINE集客、Web広告、ウェビナー、販売導線の構築、マーケティング自動化などに取り組んでいます。</p></div></div><p class="also">また、オンラインセミナー・講座の企画運営、動画教材の制作、AIを活用した業務効率化や新規事業の開発も進めております。</p></section>
-  <section aria-labelledby="h-award"><h2 id="h-award">受賞</h2><div class="award"><h3><span>UTAGE AWARD 2026</span> <span>教育ファネル部門</span> <span>受賞</span></h3><p class="pub">2026年11月</p><p>年間売上 約2倍の成長と、広告費用対効果（ROAS）約2,200％の成果が評価されました。</p><div class="stats"><div><b>約2倍</b><span>年間売上の成長</span></div><div><b>約2,200％</b><span>広告費用対効果（ROAS）</span></div></div><figure class="lead"><img src="./company/utage-speech.jpg" width="1200" height="800" loading="lazy" alt="UTAGE AWARD 2026 の表彰式で盾を持つ代表の居村"><figcaption>表彰式にて</figcaption></figure><figure class="lead"><img src="./company/utage-award.jpg" width="1200" height="800" loading="lazy" alt="UTAGE AWARD 2026 の表彰式の壇上"></figure></div></section>
+  <section class="award" aria-labelledby="h-award"><div class="award-in"><h2 id="h-award">受賞</h2><h3><span class="en">UTAGE AWARD 2026</span><span class="ja"><span>教育ファネル部門</span> <span>受賞</span></span></h3><i class="rule" aria-hidden="true"></i><p class="pub">2026年11月</p><p class="txt">年間売上 約2倍の成長と、広告費用対効果（ROAS）約2,200％の成果が評価されました。</p><div class="nums"><div><b>約2倍</b><span>年間売上の成長</span></div><div><b>約2,200％</b><span>広告費用対効果（ROAS）</span></div></div><figure><img src="./company/utage-speech.jpg" width="1200" height="800" loading="lazy" alt="UTAGE AWARD 2026 の表彰式で盾を持つ代表の居村"></figure><figure class="sub"><img src="./company/utage-award.jpg" width="1200" height="800" loading="lazy" alt="UTAGE AWARD 2026 の表彰式の壇上"><figcaption>表彰式にて（2026年11月）</figcaption></figure><div class="vid"><h4>受賞した集客の仕組みの紹介動画</h4><p>広告から LINE 診断・個別相談の予約までを自動でつなぐ仕組みを、構築の事例で紹介しています（56秒）。</p><figure><video controls playsinline preload="none" width="1280" height="720" poster="./company/funnel-poster.jpg"><source src="./company/funnel.mp4" type="video/mp4"></video></figure></div></div></section>
   <section aria-labelledby="h-links"><h2 id="h-links">関連リンク</h2><ul class="links"><li><a href="https://eden-kobetu.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.7 2.6 2.7 14.4 0 17M12 3.5c-2.7 2.6-2.7 14.4 0 17"/></svg><span>家庭教師Eden 公式サイト</span></a></li><li><a href="https://www.instagram.com/eden_juken/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.1" cy="6.9" r=".6"/></svg><span>Instagram</span></a></li><li><a href="https://www.youtube.com/channel/UCXcykDnZ_MJnxvPSUm7ZUCw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.6-2.7z"/></svg><span>YouTube「家庭教師Eden」</span></a></li><li><a href="https://www.youtube.com/@gyakuten_goukaku" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.6-2.7z"/></svg><span>YouTube「なおき先生の中学受験逆転合格チャンネル」</span></a></li><li><a href="https://line.me/R/ti/p/@394xhbmi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c-5.1 0-9.3 3.3-9.3 7.4 0 3.7 3.3 6.8 7.8 7.3l-.7 3 4-2.9c4.4-.7 7.5-3.7 7.5-7.4 0-4.1-4.2-7.4-9.3-7.4z"/></svg><span>LINE 公式アカウント</span></a></li></ul></section>
   <section aria-labelledby="h-mkt"><h2 id="h-mkt">発信とマーケティング</h2><div class="lead2"><p>中学受験をする家庭に向けて、YouTube・Instagram・LINE で学習法や受験の情報を発信しています。YouTube では代表の居村によるライブセミナーを続けているほか、合格した生徒との対談や学習法の動画を公開しています。</p><p>新しく始めた YouTube チャンネル「なおき先生の中学受験逆転合格チャンネル」では、偏差値40台からの逆転合格をテーマに、過去問の使い方や学校選びの動画を出しています（登録者 約1,300人・2026年11月時点）。</p><p>LINE 公式アカウントは、問い合わせの窓口と、受講家庭の学習管理の両方に使っています。受講家庭向けには、毎週のライブ講座とグループコンサルティング、講座の動画アーカイブも運営しています。</p></div><div class="stats"><div><b>約2,200人</b><span>YouTube 登録者</span></div><div><b>460本以上</b><span>YouTube の動画</span></div><div><b>約3,600人</b><span>Instagram フォロワー</span></div><div><b>230回以上</b><span>ライブセミナー</span></div></div><p class="note">2026年11月時点。YouTube の数は「家庭教師Eden」のチャンネル</p><div class="shots2"><figure class="shot"><img src="./company/yt-seminar.jpg" width="800" height="450" loading="lazy" alt="ライブセミナーの告知画像"><figcaption>YouTube ライブセミナーの告知画像</figcaption></figure><figure class="shot"><img src="./company/yt-live.jpg" width="800" height="450" loading="lazy" alt="ライブ配信の告知画像"><figcaption>ライブ配信の告知画像（第232弾）</figcaption></figure></div></section>
   <section aria-labelledby="h-rep"><h2 id="h-rep">代表プロフィール</h2>
